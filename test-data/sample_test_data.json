@@ -1,0 +1,13 @@
+{
+  "companies": {
+    "company1": {
+      "id": "c1",
+      "admin": "admin@company1.com"
+    },
+    "company2": {
+      "id": "c2",
+      "user": "user@company2.com"
+    }
+  },
+  "environment": "staging"
+}
